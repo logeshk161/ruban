@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site is plain HTML, CSS and JavaScript stored inside a zip file, so the
+# "build" only unpacks it. The zip's own README is notes for the owner, so it is
+# left out of the published site.
+[build]
+  command = "unzip -q -o Sri_Amman_Coconut_Website.zip -x '*/README.md' -d dist"
+  publish = "dist/Sri_Amman_Coconut_Website"
