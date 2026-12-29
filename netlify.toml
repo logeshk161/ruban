@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site is plain HTML, CSS and JavaScript, stored in this repository as a zip.
+# There is nothing to install or compile: the build only unpacks the zip.
+[build]
+  command = "unzip -oq Sri_Amman_Coconut_Website.zip -d dist"
+  publish = "dist/Sri_Amman_Coconut_Website"
